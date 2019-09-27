@@ -6,22 +6,18 @@ Taking two path parts and combining them into a single path part is the fundamen
 The combine API has:
 
 ---
-`CombineTwoUnresolvedUnchecked(string directorySeparator, string path1, string path2)`
+`CombineUnresolvedUnchecked(string directorySeparator, string path1, string path2)`
 
 This is literally just string concatenation. Useful as a base method to call after checking and manipulating (ensuring) has been done, and for conceptual clarity when required. Unchecked: 1) the directory separator is not checked for whether it is one of the valid directory separators, 2) the first path is not checked to be non-directory indicated, 3) the second path is not checked to be non root-indicated.
 
 The resulting path is not resolved.
 
-Note the method name is qualified with "-Two" to allow later params array methods to be the default. This naming complexity is required to allow distinguishing between different "stringly"-typed values, like directory separator and paths. Strongly-typed versions of these methods would not share this naming difficulty.
-
 ---
-`CombineTwoUnresolvedSimple(string directorySeparator, string path1, string path2)`
+`CombineUnresolvedSimple(string directorySeparator, string path1, string path2)`
 
 This performs checks, but does not ensure that the checked conditions are met, and instead throws an exception. Checked: 1) the directory separator is checked to be an actual directory separator 2) the first path is checked to be non-directory indicated, 3) the second path is checked to be non root-indicated. Simple: 1) an exception is thrown if the directory separator is not one of the valid directory separators, 2) an exception is thrown if first path is not non-directory indicated, 3) an exception is thrown if the second path is non-root indicated.
 
 The resulting path is not resolved.
-
-Note the method name is qualified with "-Two" to allow later params array methods to be the default.
 
 ---
 `CombineTwoUnresolved(string directorySeparator, string path1, string path2)`
@@ -30,7 +26,7 @@ This checks that the directory separator is one of the valid directory separator
 
 The resulting path is not resolved.
 
-Note the method name is qualified with "-Two" to allow later params array methods to be the default.
+Note the method name is qualified with "-Two" to allow later params array methods to be the default. This naming complexity is required to allow distinguishing between different "stringly"-typed values, like directory separator and paths. Strongly-typed versions of these methods would not share this naming difficulty.
 
 ---
 `CombineUnresolved(string directorySeparator, params string[] paths)`
