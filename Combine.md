@@ -12,6 +12,8 @@ This is literally just string concatenation. Useful as a base method to call aft
 
 The resulting path is not resolved.
 
+Note the method name is qualified with "-Two" to allow later params array methods to be the default. This naming complexity is required to allow distinguishing between different "stringly"-typed values, like directory separator and paths. Strongly-typed versions of these methods would not share this naming difficulty.
+
 ---
 `CombineTwoUnresolvedSimple(string directorySeparator, string path1, string path2)`
 
@@ -19,7 +21,7 @@ This performs checks, but does not ensure that the checked conditions are met, a
 
 The resulting path is not resolved.
 
-Note the method name is qualified with "-Two" to allow later params array methods to be the default. This naming complexity is required to allow distinguishing between different "stringly"-typed values, like directory separator and paths. Strongly-typed versions of these methods would not share this naming difficulty.
+Note the method name is qualified with "-Two" to allow later params array methods to be the default.
 
 ---
 `CombineTwoUnresolved(string directorySeparator, string path1, string path2)`
