@@ -41,7 +41,9 @@ The performs the same checks and manipulations as the `CombineUnresolved(...)` m
 Note the method name is qualified with "-Two" to allow later params array methods to be the default.
 
 ---
-`Combine(string directorySeparator, params string[] paths)`
+`CombineSpecifySeparator(string directorySeparator, params string[] paths)`
+
+Note that the method name must be qualified with '-SpecifySeparator' due to method group confusion with the later `Combine()` method.
 
 ---
 `CombineTwo(string path1, string path2)`
