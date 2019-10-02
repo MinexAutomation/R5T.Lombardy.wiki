@@ -13,7 +13,7 @@ This is literally just string concatenation. Useful as a base method to call aft
 The resulting path is not resolved.
 
 ---
-`CombineUnresolvedSimple(string directorySeparator, string path1, string path2)`
+`CombineUnresolvedChecked(string directorySeparator, string path1, string path2)`
 
 This performs checks, but does not ensure that the checked conditions are met, and instead throws an exception. Checked: 1) the directory separator is checked to be an actual directory separator 2) the first path is checked to be non-directory indicated, 3) the second path is checked to be non root-indicated. Simple: 1) an exception is thrown if the directory separator is not one of the valid directory separators, 2) an exception is thrown if first path is not non-directory indicated, 3) an exception is thrown if the second path is non-root indicated.
 
